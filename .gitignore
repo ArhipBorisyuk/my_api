@@ -1,0 +1,5 @@
+vendor/
+*.log
+*.env
+*.sql
+tools/generate_key.php
